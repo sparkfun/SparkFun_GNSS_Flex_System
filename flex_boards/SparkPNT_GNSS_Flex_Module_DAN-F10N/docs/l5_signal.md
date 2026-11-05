@@ -47,7 +47,7 @@ B5 62 06 8A 09 00 01 04 00 00 01 00 32 10 01 E2 0E
 </figure>
 
 
-<!-- 
+<!--
 | Configuration layer | Configuration string |
 | :---- | :--------------------------------------------------: |
 | RAM   | `B5 62 06 8A 09 00 01 01 00 00 01 00 32 10 01 DF F6` |
@@ -96,7 +96,7 @@ B5 62 06 8A 09 00 01 04 00 00 01 00 32 10 00 E1 0D
 <figcaption markdown>Table 4: UBX binary strings to revert the GPS `L5` signal health status monitoring to default</figcaption>
 </figure>
 
-<!-- 
+<!--
 | Configuration layer | Configuration string |
 | :---- | :--------------------------------------------------: |
 | RAM   | `B5 62 06 8A 09 00 01 01 00 00 01 00 32 10 00 DE F5` |

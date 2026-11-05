@@ -499,7 +499,7 @@ Below, are the features that are available from the LG580P GNSS receiver.
 		The UART ports have the following configuration settings:
 
 		- Logic Level: **3.3V**
-		- Baudrate: 9600bps, 115200bps, 230400bps, 460800bps, 921600bps, and 3000000bps 
+		- Baudrate: 9600bps, 115200bps, 230400bps, 460800bps, 921600bps, and 3000000bps
 		- Data Bits: 8
 		- Parity: No
 		- Stop Bits: 1

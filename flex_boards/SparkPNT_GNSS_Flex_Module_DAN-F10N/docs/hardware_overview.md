@@ -421,7 +421,7 @@ Below, are the features that are available from the DAN-F10N GNSS receiver.
 
 
 	!!! info "Configuration Settings"
-		The UART interface can be configured with the `CFG-UART1-*` messages, but will initially have the following settings: 
+		The UART interface can be configured with the `CFG-UART1-*` messages, but will initially have the following settings:
 
 		- Baudrate: 9600 to 921600bps *(Default: 38400bps)*
 		- Data Bits: 8

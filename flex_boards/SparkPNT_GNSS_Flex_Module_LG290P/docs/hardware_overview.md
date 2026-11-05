@@ -484,7 +484,7 @@ Below, are the features that are available from the LG290P GNSS receiver.
 	<div markdown>
 
 	!!! info "Default Configuration"
-		By default, the UART ports are configured with the following settings: 
+		By default, the UART ports are configured with the following settings:
 
 		- Logic Level: **3.3V**
 		- Baudrate: **460800bps**

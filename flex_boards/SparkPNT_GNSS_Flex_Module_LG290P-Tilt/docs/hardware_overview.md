@@ -638,7 +638,7 @@ Below, are the features that are available from the IM19 attitude module.
 
 
 	!!! info "Default Configuration"
-		By default, the UART ports are configured with the following settings: 
+		By default, the UART ports are configured with the following settings:
 
 
 		<div class="grid" markdown>
@@ -885,7 +885,7 @@ Below, are the features that are available from the IM19 attitude module.
 
 
 	!!! info "Default Configuration"
-		By default, the UART ports are configured with the following settings: 
+		By default, the UART ports are configured with the following settings:
 
 
 		<div class="grid" markdown>

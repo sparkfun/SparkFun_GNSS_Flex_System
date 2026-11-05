@@ -991,7 +991,7 @@ Below, are the features that are available from the IM19 attitude module.
 
 
 	!!! info "Default Configuration"
-		By default, the UART ports are configured with the following settings: 
+		By default, the UART ports are configured with the following settings:
 
 		- Baudrate: **115200bps**
 		- Data Bits: 8
