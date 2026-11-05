@@ -148,6 +148,38 @@ Users should install the [RXTools software suite](https://www.septentrio.com/en/
 
 
 
+## Arduino Library
+The [Eridano-Septentrio Arduino Library](https://github.com/septentrio-gnss/Eridano) can be installed from the library manager in the Arduino IDE by searching for:
+
+	Eridano-Septentrio Arduino Library
+
+<div class="grid" markdown>
+
+<div markdown>
+
+<figure markdown>
+[![Library listed in the library manager of the Arduino IDE](./assets/img/hookup_guide/arduino_library.png "Click to enlarge"){ width="400" }](./assets/img/hookup_guide/arduino_library.png)
+<figcaption markdown>Eridano-Septentrio Arduino Library in the library manager of the Arduino IDE.</figcaption>
+</figure>
+
+</div>
+
+
+<div markdown>
+
+!!! tip "Manually Download the Arduino Library"
+	For users who would like to manually download and install the library, the `*.zip` file can be accessed from the [GitHub repository](https://github.com/septentrio-gnss/Eridano) or downloaded by clicking the button below.
+
+	<article style="text-align: center;" markdown>
+	[:octicons-download-16:{ .heart } Download the Arduino Library](https://github.com/septentrio-gnss/Eridano/archive/refs/heads/main.zip){ .md-button .md-button--primary }
+	</article>
+
+</div>
+
+</div>
+
+
+
 ## Serial Interface
 Once connected through the USB interface, the mosaic-G5 P3 module emulates two virtual serial ports, which can be accessed as standard `COM` ports to the receiver.
 
