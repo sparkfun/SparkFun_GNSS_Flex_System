@@ -4,3 +4,7 @@
 
 	!!! info "Account Registration Required"
 		If this is your first visit to our forum, you'll need to create a [Forum Account](https://community.sparkfun.com/signup) to post questions.
+
+
+## Antenna Issues
+At a minimum, we recommend utilizing an active L1/L2/L5 antenna with the LG580P. Some customer have reported that the LG580P remains in an `RTK Float` status, when utilizing GNSS antennas that don't meet these specifications. However, users just need to mask the signals and satellites that are available to the GNSS receiver.
