@@ -5,10 +5,10 @@
 <div markdown>
 
 - Product Pages
-	- :sfe: [SparkPNT GNSS Flex Module - ZED-X20P](https://www.sparkfun.com/sparkpnt-gnss-flex-module-zed-x20p.html)
-	- :sfe: [SparkPNT GNSS Flex Module - ZED-X20P & IM19](https://www.sparkfun.com/sparkpnt-gnss-flex-module-zed-x20p-im19-imu.html)
-	- :sfe: [SparkFun GNSS Flex pHAT - ZED-X20P](https://www.sparkfun.com/sparkfun-gnss-flex-phat-zed-x20p.html)
-	- :sfe: [SparkFun GNSS Flex pHAT - ZED-X20P & IM19](https://www.sparkfun.com/sparkfun-gnss-flex-phat-zed-x20p-im19-imu.html)
+	- :sfe: [SparkPNT GNSS Flex Module - mosaic-G5 P3](https://www.sparkfun.com/sparkpnt-gnss-flex-module-mosaic-g5-p3.html)
+	- :sfe: [SparkPNT GNSS Flex Module - mosaic-G5 P3 & IM19](https://www.sparkfun.com/sparkpnt-gnss-flex-module-mosaic-g5-p3-im19-imu.html)
+	- :sfe: [SparkFun GNSS Flex pHAT - mosaic-G5 P3](https://www.sparkfun.com/sparkfun-gnss-flex-phat-mosaic-g5-p3.html)
+	- :sfe: [SparkFun GNSS Flex pHAT - mosaic-G5 P3 & IM19](https://www.sparkfun.com/sparkfun-gnss-flex-phat-mosaic-g5-p3-im19-imu.html)
 - :material-folder-cog: Design Files:
 	- :fontawesome-solid-file-pdf: [Board Dimensions](./assets/board_files/dimensions.pdf)
 	- :fontawesome-solid-file-pdf: [Schematic](./assets/board_files/schematic.pdf)

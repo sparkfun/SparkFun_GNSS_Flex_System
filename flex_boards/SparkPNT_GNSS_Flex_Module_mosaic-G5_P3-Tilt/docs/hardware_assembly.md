@@ -42,6 +42,6 @@ SparkPNT GNSS Flex modules are *plug-in boards* featuring different GNSS receive
 
 
 <figure markdown>
-[![Stacking ZED-X20P GNSS Flex module onto a carrier board](./assets/img/hookup_guide/animation-attach_module.gif){ width="400" }](./assets/img/hookup_guide/animation-attach_module.gif "Click to enlarge")
+[![Stacking mosaic-G5 P3 GNSS Flex module onto a carrier board](./assets/img/hookup_guide/animation-attach_module.gif){ width="400" }](./assets/img/hookup_guide/animation-attach_module.gif "Click to enlarge")
 <figcaption markdown>Stacking a GNSS Flex module onto a *carrier* board.</figcaption>
 </figure>
