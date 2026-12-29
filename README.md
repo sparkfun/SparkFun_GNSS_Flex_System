@@ -92,7 +92,7 @@ Product Variants
 
 
 
-Version History
+Release History
 ---------------
 
 - [r2025-08](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2025-08) - Initial Release
