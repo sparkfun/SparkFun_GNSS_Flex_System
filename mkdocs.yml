@@ -449,13 +449,13 @@ nav:
   - GNSS Flex Modules:
     - modules.md
     - mosaic-X5: '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_mosaic-X5/mkdocs.yml'
+    - mosaic-X5 & IM19: '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_mosaic-X5-Tilt/mkdocs.yml'
+    - mosaic-G5_P3 (w/ IM19): '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_mosaic-G5_P3-Tilt/mkdocs.yml'
     - LG290P: '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_LG290P/mkdocs.yml'
-    - DAN-F10N: '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_DAN-F10N/mkdocs.yml'
-    - LG290P (w/ IMU): '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_LG290P-Tilt/mkdocs.yml'
-    - ZED-X20P (w/ IMU): '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_ZED-X20P-Tilt/mkdocs.yml'
+    - LG290P & IM19: '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_LG290P-Tilt/mkdocs.yml'
     - LG580P: '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_LG580P/mkdocs.yml'
-    - mosaic-X5 (w/ IMU): '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_mosaic-X5-Tilt/mkdocs.yml'
-    - mosaic-G5_P3 (w/ IMU): '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_mosaic-G5_P3-Tilt/mkdocs.yml'
+    - ZED-X20P (w/ IM19): '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_ZED-X20P-Tilt/mkdocs.yml'
+    - DAN-F10N: '!include ./flex_boards/SparkPNT_GNSS_Flex_Module_DAN-F10N/mkdocs.yml'
   - Carrier Boards:
     - carriers.md
     - pHAT: '!include ./flex_boards/SparkFun_GNSS_Flex_pHAT/mkdocs.yml'

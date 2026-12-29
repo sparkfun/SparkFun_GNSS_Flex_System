@@ -71,10 +71,12 @@ Product Variants
     - [GPS-29061](https://www.sparkfun.com/sparkpnt-gnss-flex-module-dan-f10n.html) - u-blox DAN-F10N GNSS Flex module
     - [GPS-29362](https://www.sparkfun.com/sparkpnt-gnss-flex-module-zed-x20p.html) - u-blox ZED-X20P GNSS Flex module
     - [GPS-28870](https://www.sparkfun.com/sparkpnt-gnss-flex-module-lg580p.html) - Quectel LG580P GNSS Flex module
-  - GNSS Module w/ IMU:
-    - [GPS-29469](https://www.sparkfun.com/sparkpnt-gnss-flex-module-lg290p-im19-imu.html) - Quectel LG290P GNSS Flex module + IM19 IMU
-    - [GPS-28997](https://www.sparkfun.com/sparkpnt-gnss-flex-module-zed-x20p-im19-imu.html) - u-blox ZED-X20P GNSS Flex module + IM19 IMU
-    - [GPS-29457](https://www.sparkfun.com/sparkpnt-gnss-flex-module-mosaic-x5-im19-imu.html) - Septentrio mosaic-X5 GNSS Flex module + IM19 IMU
+	- [GPS-29209](https://www.sparkfun.com/sparkpnt-gnss-flex-module-mosaic-g5-p3.html) - Septentrio mosaic-G5 P3 GNSS Flex module
+  - GNSS Module & IMU:
+    - [GPS-29469](https://www.sparkfun.com/sparkpnt-gnss-flex-module-lg290p-im19-imu.html) - Quectel LG290P + IM19 IMU GNSS Flex module
+    - [GPS-28997](https://www.sparkfun.com/sparkpnt-gnss-flex-module-zed-x20p-im19-imu.html) - u-blox ZED-X20P + IM19 IMU GNSS Flex module
+    - [GPS-29457](https://www.sparkfun.com/sparkpnt-gnss-flex-module-mosaic-x5-im19-imu.html) - Septentrio mosaic-X5 + IM19 IMU GNSS Flex module
+	- [GPS-29363](https://www.sparkfun.com/sparkpnt-gnss-flex-module-mosaic-g5-p3-im19-imu.html) - Septentrio mosaic-G5 P3 + IM19 IMU GNSS Flex module
 - Carrier Boards:
   - [GPS-28137](https://www.sparkfun.com/sparkfun-gnss-flex-phat.html) - GNSS Flex pHAT
   - [GPS-28962](https://www.sparkfun.com/sparkfun-gnss-flex-breakout.html) - GNSS Flex Breakout Board
@@ -85,23 +87,27 @@ Product Variants
     - [GPS-29491](https://www.sparkfun.com/sparkfun-gnss-flex-phat-dan-f10n.html) - GNSS Flex pHAT w/ the u-blox DAN-F10N GNSS Flex module
     - [GPS-29887](https://www.sparkfun.com/sparkfun-gnss-flex-phat-zed-x20p.html) - GNSS Flex pHAT w/ the u-blox ZED-X20P GNSS Flex module
     - [GPS-29890](https://www.sparkfun.com/sparkfun-gnss-flex-phat-lg580p.html) - GNSS Flex pHAT w/ the Quectel LG580P GNSS Flex module
-  - pHAT + GNSS Module w/ IMU:
-    - [GPS-29891](https://www.sparkfun.com/sparkfun-gnss-flex-phat-lg290p-im19-imu.html) - GNSS Flex pHAT w/ the Quectel LG290P GNSS Flex module + IM19 IMU
-    - [GPS-29888](https://www.sparkfun.com/sparkfun-gnss-flex-phat-zed-x20p-im19-imu.html) - GNSS Flex pHAT w/ the u-blox ZED-X20P GNSS Flex module + IM19 IMU
-    - [GPS-29889](https://www.sparkfun.com/sparkpnt-gnss-flex-phat-mosaic-x5-im19-imu.html) - GNSS Flex pHAT w/ the Septentrio mosaic-X5 GNSS Flex module + IM19 IMU
+	- [GPS-30384](https://www.sparkfun.com/sparkfun-gnss-flex-phat-mosaic-g5-p3.html) - GNSS Flex pHAT w/ the Septentrio mosaic-G5 P3 GNSS Flex module
+  - pHAT + GNSS Module & IMU:
+    - [GPS-29891](https://www.sparkfun.com/sparkfun-gnss-flex-phat-lg290p-im19-imu.html) - GNSS Flex pHAT w/ the Quectel LG290P + IM19 IMU GNSS Flex module
+    - [GPS-29888](https://www.sparkfun.com/sparkfun-gnss-flex-phat-zed-x20p-im19-imu.html) - GNSS Flex pHAT w/ the u-blox ZED-X20P + IM19 IMU GNSS Flex module
+    - [GPS-29889](https://www.sparkfun.com/sparkpnt-gnss-flex-phat-mosaic-x5-im19-imu.html) - GNSS Flex pHAT w/ the Septentrio mosaic-X5 + IM19 IMU GNSS Flex module
+	- [GPS-30546](https://www.sparkfun.com/sparkfun-gnss-flex-phat-mosaic-g5-p3-im19-imu.html) - GNSS Flex pHAT w/ the Septentrio mosaic-G5 P3 + IM19 IMU GNSS Flex module
 
 
 
 Release History
 ---------------
 
-- [r2025-08](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2025-08) - Initial Release
+- [r2025-08](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2025-08) - Initial Release; includes mosaic-X5 and LG290P GNSS Flex modules
 - [r2025-08a](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2025-08a) - Docs Update
-- [r2025-09](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2025-09) - Adds DAN-F10N, ZED-X20P, and LG290P (w/ IMU) GNSS Flex modules
+- [r2025-09](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2025-09) - Adds DAN-F10N, ZED-X20P (w/ IM19), and LG290P & IM19 GNSS Flex modules
 - [r2025-09a](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2025-09a) - Adds GNSS Flex Breakout board and Docs Updates
 - [r2025-10](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2025-10) - Adds LG580P GNSS Flex module and Docs Updates
-- [r2025-10a](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2025-10a) - Adds mosaic-X5 w/ IMU GNSS Flex module
+- [r2025-10a](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2025-10a) - Adds mosaic-X5 & IM19 GNSS Flex module
 - [r2025-10b](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2025-10b) - Docs Updates and ZED-X20P Firmware Update
+- [r2026-03](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2026-03) - Docs Updates and adds mosaic-G5 P3 (w/ IM19) Flex module
+- [r2027-01](https://github.com/sparkfun/SparkFun_GNSS_Flex_System/releases/tag/r2027-01) - Adds P23M (w/ IM19) Flex module
 
 
 > [!NOTE]
