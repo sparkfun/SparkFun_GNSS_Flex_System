@@ -1066,7 +1066,7 @@ Below, are the features that are available from the IM19 attitude module.
 	<div markdown>
 
 	<figure markdown>
-	[![General use pins](./assets/img/hookup_guide/headers-leds.png){ width="400" }](./assets/img/hookup_guide/gpio.png "Click to enlarge")
+	[![General use pins](./assets/img/hookup_guide/headers-leds.png){ width="400" }](./assets/img/hookup_guide/headers-leds.png "Click to enlarge")
 	<figcaption markdown>The GPIO pins on the mosaic-G5 P3 GNSS Flex module.</figcaption>
 	</figure>
 
