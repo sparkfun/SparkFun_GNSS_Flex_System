@@ -704,7 +704,7 @@ When configured, fed with the Pulse-Per-Second signal and NMEA GGA, RMC, and GST
 <div style="text-align: center;" markdown>
 
 <article class="video-500px" style="text-align: center; margin: auto;" markdown>
-<iframe src="https://global.feymani.com/files/im19.mp4" type="video/mp4" title="Feyman Inc - Product Intro for IM19 Module" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/rhcenQXoN5w" title="Feyman Inc - Product Intro for IM19 Module" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </article>
 
 </div>
