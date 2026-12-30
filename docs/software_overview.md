@@ -10,38 +10,38 @@ Most of the manufacturers will provide software that is designed to specifically
 
 <div class="grid cards" markdown>
 
-- :septentrio:**septentrio**
+- :hexagon-primary:{ .icon-max-width } | :septentrio-primary:{ .icon-max-width }
 
 	---
 
-	On Windows & Linux platforms, Septentrio provides the RxTools software suite for their GNSS products:
+	On Windows & Linux platforms, Septentrio provides their RxTools software suite for their GNSS products:
 
 	- [Software Page](https://www.septentrio.com/en/products/gps-gnss-receiver-software/rxtools)
 	- [Download & User Manual](https://www.septentrio.com/en/products/gps-gnss-receiver-software/rxtools#resources)
 	- [Tutorial Videos](https://www.youtube.com/playlist?list=PLUxLg2_PvvdHZ73CnfhS7ZePIIIUR7bON)
 
 
-- <span class="twemoji enlarge-logo" style="width: 100%;">:quectel-primary:</span>
-
-	---
-
-	On Windows platforms, Quectel provides the QGNSS *(v2.x)* software application for their GNSS products:
-
-	- [Download & User Manual](https://www.quectel.com/download/qgnss_v2-1_en/)
-	- [GitHub Repository](https://github.com/quectel-open-source/GNSSTool)
-
-
 - :ublox-primary:{ .icon-max-width }
 
 	---
 
-	On Windows platforms, u-blox provides the [u-center 2](https://www.u-blox.com/en/u-center-2) software application for their GNSS products:
+	On Windows platforms, u-blox provides their [u-center 2](https://www.u-blox.com/en/u-center-2) software application for their GNSS products:
 
 	- [Software Page](https://www.u-blox.com/en/product/u-center)
 	- [Download](https://u-center2-updates.u-blox.com/u-center2-installer.exe)
 	- [User Manual](https://www.u-blox.com/en/info/u-center-2-user-guide)
 	- [Webinar](https://www.youtube.com/watch?v=ZYttFyZ_7Uo)
 	- [Tutorial Videos](https://www.youtube.com/watch?v=UY2XTb72SXA&list=PLSzSoRUA4EXuo9NTsbTnK84MiKvbVCEKt)
+
+
+-  :quectel-primary:{ .icon-max-width }
+
+	---
+
+	On Windows platforms, Quectel provides their QGNSS *(v2.x)* software application for their GNSS products:
+
+	- [Download & User Manual](https://www.quectel.com/download/qgnss_v2-1_en/)
+	- [GitHub Repository](https://github.com/quectel-open-source/GNSSTool)
 
 </div>
 

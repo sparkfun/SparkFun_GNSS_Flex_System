@@ -39,7 +39,7 @@ The GNSS Flex system is designed to be modular with a standardized pin layout th
 
 
 ### Board Variants
-Below, are two generic examples of a GNSS Flex *module* and *carrier* board.
+Below, are two generic examples of a GNSS Flex *module* and *carrier* board. Click the buttons below to display our available products by their board type; otherwise, click on the cyan information bar below to expand it and display all the available boards.
 
 
 <div class="grid cards" align="center" markdown>
@@ -70,17 +70,14 @@ Below, are two generic examples of a GNSS Flex *module* and *carrier* board.
 </div>
 
 
+??? info "Entire Ecosystem - *Open to See All Boards*"
+	<div class="grid cards" markdown>
 
-### Ecosystem Boards
-Below, are all the available GNSS Flex boards in our ecosystem.
+	--8<-- "./modules.md:9:201"
 
-<div class="grid cards" markdown>
+	--8<-- "./carriers.md:9:36"
 
---8<-- "./modules.md:9:166"
-
---8<-- "./carriers.md:9:36"
-
-</div>
+	</div>
 
 
 
